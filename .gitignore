@@ -1,0 +1,6 @@
+out/
+data/
+javadoc/
+*.class
+.idea/
+*.iml
